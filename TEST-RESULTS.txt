@@ -1,0 +1,90 @@
+
+> nyaya-ai@2.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: static UI and health routes
+ok 1 - static UI and health routes
+  ---
+  duration_ms: 356.843247
+  type: 'test'
+  ...
+# Subtest: fictional sample simplification and translation in all three languages
+ok 2 - fictional sample simplification and translation in all three languages
+  ---
+  duration_ms: 23.12957
+  type: 'test'
+  ...
+# Subtest: sample Q&A returns hearing and refuses unsupported query
+ok 3 - sample Q&A returns hearing and refuses unsupported query
+  ---
+  duration_ms: 14.398713
+  type: 'test'
+  ...
+# Subtest: real sample WAV, audio-player link, QR SVG and revocation for all languages
+ok 4 - real sample WAV, audio-player link, QR SVG and revocation for all languages
+  ---
+  duration_ms: 132.955928
+  type: 'test'
+  ...
+# Subtest: validation and missing API key produce actionable errors
+ok 5 - validation and missing API key produce actionable errors
+  ---
+  duration_ms: 5.126416
+  type: 'test'
+  ...
+# Subtest: digital PDF, image and scanned PDF extraction
+ok 6 - digital PDF, image and scanned PDF extraction
+  ---
+  duration_ms: 1118.730727
+  type: 'test'
+  ...
+# Subtest: arbitrary text produces a real WAV using local TTS
+ok 7 - arbitrary text produces a real WAV using local TTS
+  ---
+  duration_ms: 43.378084
+  type: 'test'
+  ...
+# Subtest: unauthenticated workspace redirects; private API rejects access
+ok 8 - unauthenticated workspace redirects; private API rejects access
+  ---
+  duration_ms: 282.960577
+  type: 'test'
+  ...
+# Subtest: register validates, saves hashed password, creates protected session
+ok 9 - register validates, saves hashed password, creates protected session
+  ---
+  duration_ms: 234.843454
+  type: 'test'
+  ...
+# Subtest: incorrect password rejected and login survives reload
+ok 10 - incorrect password rejected and login survives reload
+  ---
+  duration_ms: 174.88571
+  type: 'test'
+  ...
+# Subtest: other accounts cannot revoke another user audio; share link works without login; logout revokes session and audio
+ok 11 - other accounts cannot revoke another user audio; share link works without login; logout revokes session and audio
+  ---
+  duration_ms: 84.487234
+  type: 'test'
+  ...
+# Subtest: accounts persist across restart, sessions do not; cross-origin writes denied
+ok 12 - accounts persist across restart, sessions do not; cross-origin writes denied
+  ---
+  duration_ms: 278.048952
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1775.545109
+
+Frontend and server JavaScript syntax checks: passed.
+Interactive browser test: blocked by Chromium administrator policy (ERR_BLOCKED_BY_ADMINISTRATOR).
+Live Gemini integration and physical phone scanning: not verified here.
